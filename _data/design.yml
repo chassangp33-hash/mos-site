@@ -1,0 +1,22 @@
+palette: personnalisee
+couleurs:
+  principale: '#566E82'
+  sombre: '#2C3D4C'
+  accent: '#B89B6A'
+  titres: '#2C3D4C'
+  texte: '#3A4752'
+  fond: '#F3F5F6'
+  fond_bleute: '#E6EBEF'
+  fond_sable: '#EFE7D8'
+police_texte: Jost
+police_titres: Jost
+taille_texte: '1'
+taille_titres: '1'
+taille_logo: '1'
+fonds:
+  accueil_haut: sombre
+  accueil_domaines: fond_bleute_clair
+  accueil_chiffres: fond_sable
+  accueil_citation: principale
+  contact: sombre
+  pied_de_page: sombre

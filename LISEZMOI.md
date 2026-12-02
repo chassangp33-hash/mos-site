@@ -22,8 +22,8 @@ Projets › « Add an entry » en bas de la liste. Glisser les projets pour chan
 Cocher « Afficher aussi sur la page ERP » pour qu'il apparaisse sur la page ERP.
 La page Missions range les projets selon leur champ « Mission ».
 
-## Couleurs
-Réglages du site › Couleurs : codes au format #RRGGBB (ex. #566E82).
+## Design (couleurs, polices, tailles)
+Rubrique « Design » : palette toute prête ou « Mes couleurs » (codes #RRGGBB), police du texte et des titres, taille du texte, des titres et du logo, couleur de fond de chaque bloc.
 
 ## Pendant le développement
 « Masquer le site de Google » est coché : le site n'apparaît pas dans les moteurs de recherche.

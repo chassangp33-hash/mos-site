@@ -45,6 +45,182 @@ content:
       - { name: citation, label: Citation, type: string }
       - { name: citation_texte, label: Texte sous la citation, type: text }
 
+  - name: design
+    label: Design (couleurs, polices, tailles)
+    type: file
+    path: _data/design.yml
+    fields:
+      - name: palette
+        label: Palette de couleurs
+        description: "Choisissez une palette toute prête, ou « Mes couleurs » pour utiliser les codes ci-dessous."
+        type: select
+        options:
+          values:
+            - { value: "personnalisee", label: "Mes couleurs (codes ci-dessous)" }
+            - { value: "ardoise", label: "Ardoise et laiton (actuelle)" }
+            - { value: "marine", label: "Bleu marine et or" }
+            - { value: "sauge", label: "Vert sauge et terracotta" }
+            - { value: "terre", label: "Terre cuite et sable" }
+            - { value: "graphite", label: "Graphite et laiton" }
+            - { value: "bordeaux", label: "Bordeaux et beige" }
+      - name: couleurs
+        label: "Mes couleurs (codes #RRGGBB, ex. #566E82)"
+        description: "Utilisées seulement si la palette est « Mes couleurs ». Trouver un code : https://htmlcolorcodes.com/fr/"
+        type: object
+        fields:
+          - { name: principale, label: "Couleur principale (boutons, liens, chiffres)", type: string }
+          - { name: sombre, label: "Couleur sombre (bandeaux foncés)", type: string }
+          - { name: accent, label: "Couleur d'accent (filets, numéros)", type: string }
+          - { name: titres, label: Titres, type: string }
+          - { name: texte, label: Texte courant, type: string }
+          - { name: fond, label: Fond de page, type: string }
+          - { name: fond_bleute, label: Fond secondaire 1 (bleuté), type: string }
+          - { name: fond_sable, label: Fond secondaire 2 (sable), type: string }
+      - name: police_texte
+        label: Police du texte
+        type: select
+        options:
+          values:
+            - { value: "Jost", label: "Jost" }
+            - { value: "Montserrat", label: "Montserrat" }
+            - { value: "Poppins", label: "Poppins" }
+            - { value: "DM Sans", label: "DM Sans" }
+            - { value: "Raleway", label: "Raleway" }
+            - { value: "Lato", label: "Lato" }
+            - { value: "Inter", label: "Inter" }
+            - { value: "Josefin Sans", label: "Josefin Sans" }
+            - { value: "Playfair Display", label: "Playfair Display" }
+            - { value: "Cormorant Garamond", label: "Cormorant Garamond" }
+            - { value: "Libre Baskerville", label: "Libre Baskerville" }
+            - { value: "Lora", label: "Lora" }
+      - name: police_titres
+        label: Police des titres
+        type: select
+        options:
+          values:
+            - { value: "Jost", label: "Jost" }
+            - { value: "Montserrat", label: "Montserrat" }
+            - { value: "Poppins", label: "Poppins" }
+            - { value: "DM Sans", label: "DM Sans" }
+            - { value: "Raleway", label: "Raleway" }
+            - { value: "Lato", label: "Lato" }
+            - { value: "Inter", label: "Inter" }
+            - { value: "Josefin Sans", label: "Josefin Sans" }
+            - { value: "Playfair Display", label: "Playfair Display" }
+            - { value: "Cormorant Garamond", label: "Cormorant Garamond" }
+            - { value: "Libre Baskerville", label: "Libre Baskerville" }
+            - { value: "Lora", label: "Lora" }
+      - name: taille_texte
+        label: Taille du texte
+        type: select
+        options:
+          values:
+            - { value: "0.85", label: "Plus petit" }
+            - { value: "1", label: "Normal" }
+            - { value: "1.1", label: "Un peu plus grand" }
+            - { value: "1.2", label: "Plus grand" }
+            - { value: "1.35", label: "Très grand" }
+      - name: taille_titres
+        label: Taille des titres
+        type: select
+        options:
+          values:
+            - { value: "0.85", label: "Plus petit" }
+            - { value: "1", label: "Normal" }
+            - { value: "1.1", label: "Un peu plus grand" }
+            - { value: "1.2", label: "Plus grand" }
+            - { value: "1.35", label: "Très grand" }
+      - name: taille_logo
+        label: Taille du logo
+        type: select
+        options:
+          values:
+            - { value: "0.6", label: "Petit" }
+            - { value: "0.8", label: "Moyen" }
+            - { value: "1", label: "Grand (actuel)" }
+            - { value: "1.2", label: "Très grand" }
+      - name: fonds
+        label: Couleur de fond de chaque bloc
+        type: object
+        fields:
+          - name: accueil_haut
+            label: "Accueil, haut de page"
+            type: select
+            options:
+              values:
+                - { value: "fond", label: "Fond de page" }
+                - { value: "fond_bleute", label: "Fond bleuté" }
+                - { value: "fond_bleute_clair", label: "Fond bleuté très clair" }
+                - { value: "fond_sable", label: "Fond sable" }
+                - { value: "blanc", label: "Blanc" }
+                - { value: "principale", label: "Couleur principale" }
+                - { value: "sombre", label: "Couleur sombre" }
+                - { value: "accent", label: "Couleur d'accent" }
+          - name: accueil_domaines
+            label: "Accueil, les 3 cadres"
+            type: select
+            options:
+              values:
+                - { value: "fond", label: "Fond de page" }
+                - { value: "fond_bleute", label: "Fond bleuté" }
+                - { value: "fond_bleute_clair", label: "Fond bleuté très clair" }
+                - { value: "fond_sable", label: "Fond sable" }
+                - { value: "blanc", label: "Blanc" }
+                - { value: "principale", label: "Couleur principale" }
+                - { value: "sombre", label: "Couleur sombre" }
+                - { value: "accent", label: "Couleur d'accent" }
+          - name: accueil_chiffres
+            label: "Accueil, chiffres"
+            type: select
+            options:
+              values:
+                - { value: "fond", label: "Fond de page" }
+                - { value: "fond_bleute", label: "Fond bleuté" }
+                - { value: "fond_bleute_clair", label: "Fond bleuté très clair" }
+                - { value: "fond_sable", label: "Fond sable" }
+                - { value: "blanc", label: "Blanc" }
+                - { value: "principale", label: "Couleur principale" }
+                - { value: "sombre", label: "Couleur sombre" }
+                - { value: "accent", label: "Couleur d'accent" }
+          - name: accueil_citation
+            label: "Accueil, citation"
+            type: select
+            options:
+              values:
+                - { value: "fond", label: "Fond de page" }
+                - { value: "fond_bleute", label: "Fond bleuté" }
+                - { value: "fond_bleute_clair", label: "Fond bleuté très clair" }
+                - { value: "fond_sable", label: "Fond sable" }
+                - { value: "blanc", label: "Blanc" }
+                - { value: "principale", label: "Couleur principale" }
+                - { value: "sombre", label: "Couleur sombre" }
+                - { value: "accent", label: "Couleur d'accent" }
+          - name: contact
+            label: "Bandeau contact (Qui suis-je)"
+            type: select
+            options:
+              values:
+                - { value: "fond", label: "Fond de page" }
+                - { value: "fond_bleute", label: "Fond bleuté" }
+                - { value: "fond_bleute_clair", label: "Fond bleuté très clair" }
+                - { value: "fond_sable", label: "Fond sable" }
+                - { value: "blanc", label: "Blanc" }
+                - { value: "principale", label: "Couleur principale" }
+                - { value: "sombre", label: "Couleur sombre" }
+                - { value: "accent", label: "Couleur d'accent" }
+          - name: pied_de_page
+            label: "Pied de page"
+            type: select
+            options:
+              values:
+                - { value: "fond", label: "Fond de page" }
+                - { value: "fond_bleute", label: "Fond bleuté" }
+                - { value: "fond_bleute_clair", label: "Fond bleuté très clair" }
+                - { value: "fond_sable", label: "Fond sable" }
+                - { value: "blanc", label: "Blanc" }
+                - { value: "principale", label: "Couleur principale" }
+                - { value: "sombre", label: "Couleur sombre" }
+                - { value: "accent", label: "Couleur d'accent" }
   - name: projets
     label: Projets
     type: file
@@ -135,15 +311,3 @@ content:
           - { name: erp, label: ERP, type: string }
           - { name: missions, label: Missions, type: string }
           - { name: qui, label: Qui suis-je, type: string }
-      - name: couleurs
-        label: "Couleurs (code #RRGGBB)"
-        type: object
-        fields:
-          - { name: ardoise, label: Couleur principale (ardoise), type: string }
-          - { name: bleu_nuit, label: Bleu nuit, type: string }
-          - { name: laiton, label: Laiton, type: string }
-          - { name: titres, label: Titres, type: string }
-          - { name: texte, label: Texte courant, type: string }
-          - { name: fond, label: Fond de page, type: string }
-          - { name: fond_bleute, label: Fond bleuté, type: string }
-          - { name: fond_sable, label: Fond sable, type: string }

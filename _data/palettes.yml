@@ -1,0 +1,7 @@
+# Palettes toutes prêtes proposées dans « Design » (Pages CMS)
+ardoise:  { principale: '#566E82', sombre: '#2C3D4C', accent: '#B89B6A', titres: '#2C3D4C', texte: '#3A4752', fond: '#F3F5F6', fond_bleute: '#E6EBEF', fond_sable: '#EFE7D8' }
+marine:   { principale: '#25466E', sombre: '#13253D', accent: '#C2A04F', titres: '#13253D', texte: '#33404F', fond: '#F5F6F8', fond_bleute: '#E3E9F1', fond_sable: '#F1E9D6' }
+sauge:    { principale: '#5F7A64', sombre: '#2F3F33', accent: '#C0714F', titres: '#2F3F33', texte: '#3D4740', fond: '#F5F5F0', fond_bleute: '#E4EAE2', fond_sable: '#F1E4D8' }
+terre:    { principale: '#A15C3E', sombre: '#4A2E22', accent: '#C9A46A', titres: '#3E2A20', texte: '#4A3D36', fond: '#FAF6F1', fond_bleute: '#F0E6DB', fond_sable: '#EBDCC6' }
+graphite: { principale: '#4A4F55', sombre: '#1F2226', accent: '#B89B6A', titres: '#1F2226', texte: '#3B3F44', fond: '#F4F4F3', fond_bleute: '#E6E7E8', fond_sable: '#ECE6DA' }
+bordeaux: { principale: '#7A2E3A', sombre: '#3D1820', accent: '#C4A26E', titres: '#3D1820', texte: '#45363A', fond: '#F8F5F2', fond_bleute: '#EFE6E4', fond_sable: '#EFE4D2' }

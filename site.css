@@ -219,3 +219,46 @@ section[aria-label="Chiffres clés"]{background:var(--sable);box-shadow:0 0 0 10
 .page .lead-bloc{margin-bottom:56px}
 .qui .lead-bloc{margin-bottom:0}
 .qui .lead-bloc p{line-height:1.8;max-width:600px}
+
+/* ===== DESIGN réglable depuis Pages CMS (rubrique « Design ») ===== */
+:root{--or-clair:color-mix(in srgb,var(--or) 65%,#fff);--clair:color-mix(in srgb,var(--fond2) 75%,var(--nuit))}
+.top{background:color-mix(in srgb,var(--fond) 92%,transparent)}
+.brand img{height:calc(152px * var(--logo,1))}
+.top.reduit .brand img{height:calc(80px * var(--logo,1))}
+.foot img{height:calc(120px * var(--logo,1))}
+@media (max-width:900px){.brand img{height:calc(112px * var(--logo,1))}.top.reduit .brand img{height:calc(64px * var(--logo,1))}}
+.trio a{font-family:var(--police)}
+
+/* Accueil, haut de page */
+.hero{background:var(--bg-accueil_haut)}
+.accueil_haut-fonce .hero{background:radial-gradient(120% 90% at 50% 0%,color-mix(in srgb,var(--bg-accueil_haut) 86%,#fff) 0%,var(--bg-accueil_haut) 62%)}
+.accueil_haut-clair .hero .eyebrow{color:var(--ardoise)}
+.accueil_haut-clair .hero h1{color:var(--encre)}
+.accueil_haut-clair .hero .accent{color:var(--ardoise)}
+.accueil_haut-clair .hero .lead{color:var(--texte)}
+.accueil_haut-clair .hero .btn{background:var(--ardoise);color:var(--fond)}
+.accueil_haut-clair .hero .btn:hover{background:var(--nuit);color:#fff}
+.accueil_haut-clair .hero .lien-or{color:var(--texte)}
+/* Accueil, les 3 cadres */
+.trio a{background:var(--bg-accueil_domaines)}
+.trio a:hover{background:color-mix(in srgb,var(--bg-accueil_domaines) 93%,#000)}
+.accueil_domaines-fonce .trio a:hover{background:color-mix(in srgb,var(--bg-accueil_domaines) 88%,#fff)}
+.accueil_domaines-fonce .trio h3{color:#fff}
+.accueil_domaines-fonce .trio p{color:color-mix(in srgb,#fff 78%,var(--bg-accueil_domaines))}
+/* Accueil, chiffres */
+section[aria-label="Chiffres clés"]{background:var(--bg-accueil_chiffres);box-shadow:0 0 0 100vmax var(--bg-accueil_chiffres)}
+.accueil_chiffres-fonce .chiffres .nb{color:var(--or-clair)}
+.accueil_chiffres-fonce .chiffres .lib{color:#fff}
+/* Accueil, citation */
+.citation{background:var(--bg-accueil_citation)}
+.accueil_citation-clair .citation blockquote{color:var(--encre)}
+.accueil_citation-clair .citation p{color:var(--texte)}
+/* Bandeau contact */
+.contact{background:var(--bg-contact)}
+.contact-clair .contact h2{color:var(--encre)}
+.contact-clair .contact p{color:var(--texte)}
+.contact-clair .contact a{color:var(--ardoise)}
+/* Pied de page */
+.foot{background:var(--bg-pied_de_page)}
+.pied_de_page-clair .foot img{filter:none}
+.pied_de_page-clair .foot span{color:var(--texte)}

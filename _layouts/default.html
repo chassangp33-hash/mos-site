@@ -1,4 +1,8 @@
-{%- assign r = site.data.reglages -%}{%- assign c = r.couleurs -%}<!doctype html>
+{%- assign r = site.data.reglages -%}{%- assign d = site.data.design -%}
+{%- if d.palette and d.palette != 'personnalisee' and site.data.palettes[d.palette] -%}{%- assign c = site.data.palettes[d.palette] -%}{%- else -%}{%- assign c = d.couleurs -%}{%- endif -%}
+{%- assign pt = d.police_texte | default: 'Jost' -%}{%- assign ptt = d.police_titres | default: pt -%}
+{%- capture classes -%}{%- for f in d.fonds -%}{%- if f[1] == 'principale' or f[1] == 'sombre' -%}{{ f[0] }}-fonce {% else %}{{ f[0] }}-clair {% endif -%}{%- endfor -%}{%- endcapture -%}
+<!doctype html>
 <html lang="fr">
 <head>
 <meta charset="utf-8">
@@ -9,9 +13,13 @@
 <link rel="icon" type="image/png" sizes="32x32" href="{{ '/img/favicon_32.png' | relative_url }}">
 <link rel="apple-touch-icon" href="{{ '/img/favicon_180.png' | relative_url }}">
 <link rel="stylesheet" href="{{ '/site.css' | relative_url }}">
-<style>:root{--ardoise:{{ c.ardoise }};--nuit:{{ c.bleu_nuit }};--or:{{ c.laiton }};--encre:{{ c.titres }};--texte:{{ c.texte }};--fond:{{ c.fond }};--fond2:{{ c.fond_bleute }};--sable:{{ c.fond_sable }}}</style>
+{%- assign gf = '' -%}{%- if pt != 'Jost' -%}{%- assign gf = gf | append: '&family=' | append: pt | replace: ' ', '+' | append: ':ital,wght@0,300;0,400;0,500;0,600;1,400;1,500' -%}{%- endif -%}{%- if ptt != 'Jost' and ptt != pt -%}{%- assign gf = gf | append: '&family=' | append: ptt | replace: ' ', '+' | append: ':ital,wght@0,400;0,500;0,600;1,400;1,500' -%}{%- endif -%}
+{% if gf != '' %}<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?{{ gf | remove_first: '&' }}&display=swap">{% endif %}
+<style>:root{--ardoise:{{ c.principale }};--nuit:{{ c.sombre }};--or:{{ c.accent }};--encre:{{ c.titres }};--texte:{{ c.texte }};--fond:{{ c.fond }};--fond2:{{ c.fond_bleute }};--sable:{{ c.fond_sable }};--police:'{{ pt }}','Century Gothic',sans-serif;--police-titres:'{{ ptt }}','Century Gothic',sans-serif;--k:{{ d.taille_texte | default: 1 }};--kt:{{ d.taille_titres | default: 1 }};--logo:{{ d.taille_logo | default: 1 }}}
+{%- for f in d.fonds -%}{%- case f[1] -%}{%- when 'fond_bleute' -%}{%- assign v = 'var(--fond2)' -%}{%- when 'fond_bleute_clair' -%}{%- assign v = 'color-mix(in srgb,var(--fond2) 70%,#fff)' -%}{%- when 'fond_sable' -%}{%- assign v = 'var(--sable)' -%}{%- when 'blanc' -%}{%- assign v = '#fff' -%}{%- when 'principale' -%}{%- assign v = 'var(--ardoise)' -%}{%- when 'sombre' -%}{%- assign v = 'var(--nuit)' -%}{%- when 'accent' -%}{%- assign v = 'var(--or)' -%}{%- else -%}{%- assign v = 'var(--fond)' -%}{%- endcase -%}
+body{--bg-{{ f[0] }}:{{ v }}}{%- endfor -%}</style>
 </head>
-<body>
+<body class="{{ classes | strip }}">
 {% if page.intro %}<div class="entree" id="entree" role="presentation" aria-hidden="true">
 <img src="{{ '/img/logo-ardoise.svg' | relative_url }}" alt="">
 <div class="trait"></div>
