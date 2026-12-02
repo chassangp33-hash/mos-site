@@ -3,9 +3,16 @@
 Le site est hébergé gratuitement par GitHub Pages et se modifie dans le navigateur avec Pages CMS (https://app.pagescms.org).
 Chaque personne qui modifie le site a son propre compte GitHub (gratuit).
 
+Site de test : https://chassangp33-hash.github.io/mos-site/
+
+## Donner l'accès à Méthy (une seule fois)
+1. Méthy crée un compte gratuit sur https://github.com/signup et envoie son nom d'utilisateur.
+2. Pauline va dans le dépôt › Settings › Collaborators › « Add people », saisit ce nom et valide.
+3. Méthy accepte l'invitation reçue par e-mail.
+
 ## Modifier le site
 1. Aller sur https://app.pagescms.org et cliquer sur « Sign in with GitHub ».
-2. Choisir le dépôt du site.
+2. Choisir le dépôt « mos-site ». La première fois, Pages CMS demande l'autorisation d'accéder à GitHub : accepter.
 3. Dans le menu de gauche : Accueil, Projets, Pages, Réglages du site.
 4. Modifier les champs, ajouter une photo avec le bouton d'image, puis cliquer sur « Save ».
 5. Le site en ligne se met à jour tout seul en 1 à 2 minutes.
@@ -25,3 +32,6 @@ Réglages du site › Couleurs : codes au format #RRGGBB (ex. #566E82).
 ## Structure (pour un développeur)
 Jekyll : `_data/*.yml` (contenus), `_layouts/default.html` (en-tête, menu, pied de page), pages `*.html`,
 `site.css`, `site.js`, `img/`, `fonts/`. Configuration de l'éditeur : `.pages.yml`.
+
+## À deux en même temps
+Chacun peut modifier en même temps. Éviter seulement de modifier la même rubrique au même moment : le dernier « Save » l'emporte sur cette rubrique.
