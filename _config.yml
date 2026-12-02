@@ -1,0 +1,6 @@
+# Site vitrine MOS Maîtrise d'œuvre (Jekyll, compatible GitHub Pages)
+title: "MOS Maîtrise d'œuvre"
+lang: fr
+baseurl: ""   # rempli automatiquement par GitHub Pages
+markdown: kramdown
+exclude: [LISEZMOI.md, README.md, .pages.yml, Gemfile, Gemfile.lock, vendor]

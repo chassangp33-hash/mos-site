@@ -1,0 +1,45 @@
+{%- assign r = site.data.reglages -%}{%- assign c = r.couleurs -%}<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.titre_onglet | escape }}</title>
+<meta name="description" content="{{ page.description | escape }}">
+{% if r.masquer_de_google %}<meta name="robots" content="noindex, nofollow">{% endif %}
+<link rel="icon" type="image/png" sizes="32x32" href="{{ '/img/favicon_32.png' | relative_url }}">
+<link rel="apple-touch-icon" href="{{ '/img/favicon_180.png' | relative_url }}">
+<link rel="stylesheet" href="{{ '/site.css' | relative_url }}">
+<style>:root{--ardoise:{{ c.ardoise }};--nuit:{{ c.bleu_nuit }};--or:{{ c.laiton }};--encre:{{ c.titres }};--texte:{{ c.texte }};--fond:{{ c.fond }};--fond2:{{ c.fond_bleute }};--sable:{{ c.fond_sable }}}</style>
+</head>
+<body>
+{% if page.intro %}<div class="entree" id="entree" role="presentation" aria-hidden="true">
+<img src="{{ '/img/logo-ardoise.svg' | relative_url }}" alt="">
+<div class="trait"></div>
+<div class="legende">BORDEAUX — GIRONDE</div>
+</div>{% endif %}
+<div class="site">
+<header class="top">
+<div class="wrap bar">
+<a href="{{ '/' | relative_url }}" class="brand" aria-label="MOS Maîtrise d'œuvre, accueil"><img src="{{ '/img/logo-ardoise.svg' | relative_url }}" alt="MOS Maîtrise d'œuvre"></a>
+<button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+<nav id="menu" class="nav" aria-label="Menu principal">
+<div class="deroule{% if page.rubrique == 'projets' %} actif{% endif %}"><button type="button" aria-expanded="false" aria-haspopup="true">{{ r.menu.projets | escape }}</button>
+<div class="sous"><div><a href="{{ '/logement.html' | relative_url }}"{% if page.slug_mos == 'logement' %} class="actif" aria-current="page"{% endif %}>{{ r.menu.logement | escape }}</a><a href="{{ '/erp.html' | relative_url }}"{% if page.slug_mos == 'erp' %} class="actif" aria-current="page"{% endif %}>{{ r.menu.erp | escape }}</a></div></div></div>
+<a href="{{ '/missions.html' | relative_url }}"{% if page.slug_mos == 'missions' %} class="actif" aria-current="page"{% endif %}>{{ r.menu.missions | escape }}</a>
+<a href="{{ '/qui-suis-je.html' | relative_url }}"{% if page.slug_mos == 'qui' %} class="actif" aria-current="page"{% endif %}>{{ r.menu.qui | escape }}</a>
+</nav>
+</div>
+</header>
+<main>
+{{ content }}
+</main>
+<footer class="foot">
+<div class="wrap">
+<img src="{{ '/img/logo-ardoise.svg' | relative_url }}" alt="MOS Maîtrise d'œuvre">
+<span>{{ r.pied_de_page | escape }}</span>
+</div>
+</footer>
+</div>
+<script src="{{ '/site.js' | relative_url }}"></script>
+</body>
+</html>

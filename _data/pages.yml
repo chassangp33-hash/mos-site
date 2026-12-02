@@ -1,0 +1,45 @@
+logement:
+  sur_titre: Projets - Logements
+  titre: Logements collectifs
+  introduction: De la conception à la livraison, l'agence accompagne des opérations de logements collectifs de toutes tailles (maîtrise d'œuvre d'exécution, économie de la construction, assistance à maîtrise d'ouvrage) aux côtés de promoteurs, bailleurs sociaux et agences d'architecture.
+erp:
+  sur_titre: Projets - ERP
+  titre: ERP
+  introduction: |-
+    Au-delà du logement, l'agence accompagne également des opérations de petits ERP — hôtels, bureaux, commerces, crèches — souvent intégrés à des programmes mixtes de logements.
+
+    Les mêmes exigences de suivi de chantier, de rédaction des pièces techniques et de coordination des entreprises s'appliquent, à une échelle adaptée à ces programmes.
+  sous_titre: Programmes intégrant du commerce ou des bureaux
+missions:
+  sur_titre: Missions
+  titre: Trois expertises complémentaires
+  missions:
+  - numero: '01'
+    titre: Maîtrise d'œuvre d'exécution
+    texte: 'La maîtrise d''œuvre d''exécution assure le pilotage technique du chantier jusqu''à la livraison : coordination des entreprises, contrôle de la conformité et des délais, présence régulière sur site aux côtés du maître d''ouvrage et de l''architecte.'
+    projets_de:
+    - Suivi de chantier
+    - MOE d'exécution
+  - numero: '02'
+    titre: Économie de la construction
+    texte: L'économie de la construction consiste à chiffrer et rédiger les pièces techniques (CCTP) dès la conception, pour sécuriser le budget d'une opération en lien avec les équipes de maîtrise d'œuvre et les entreprises consultées.
+    projets_de:
+    - Économie de la construction
+  - numero: '03'
+    titre: Assistance à maîtrise d'ouvrage (AMO)
+    texte: 'L''assistance à maîtrise d''ouvrage accompagne le maître d''ouvrage dans le pilotage de son opération : consultation des entreprises, signature des marchés, démarches administratives et démarrage de chantier.'
+    projets_de:
+    - AMO
+qui:
+  sur_titre: Qui suis-je ?
+  nom: Methy Sella
+  portrait: /img/uploads/portrait-methy.jpg
+  presentation: |-
+    Après 9 années passées à la direction de travaux d'une agence d'architecture bordelaise, je crée MOS Maîtrise d'œuvre en novembre 2022, pour mettre cette expérience de terrain au service des acteurs de la construction.
+
+    Spécialisée dans le logement, l'agence intervient aussi pour de petits ERP, sur des missions de maîtrise d'œuvre d'exécution, d'économie de la construction et d'assistance à maîtrise d'ouvrage.
+  clients_titre: Clients
+  clients: Promoteurs, architectes et maîtres d'œuvre.
+  contact_titre: Une question, un projet ?
+  contact_lieu: Bordeaux & Gironde
+  email: methy.sella@mos-moe.fr

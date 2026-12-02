@@ -1,0 +1,149 @@
+# Configuration de l'éditeur Pages CMS (https://pagescms.org)
+media:
+  input: img/uploads
+  output: /img/uploads
+  extensions: [jpg, jpeg, png, webp]
+
+content:
+  - name: accueil
+    label: Accueil
+    type: file
+    path: _data/accueil.yml
+    fields:
+      - { name: sur_titre, label: Sur-titre, type: string }
+      - { name: titre, label: Grand titre, type: text, description: "Un retour à la ligne crée un saut de ligne sur la page." }
+      - { name: accroche, label: Accroche (italique), type: string }
+      - { name: presentation, label: Présentation, type: text }
+      - name: bouton
+        label: Bouton principal
+        type: object
+        fields:
+          - { name: texte, label: Texte du bouton, type: string }
+          - name: lien
+            label: Mène à
+            type: select
+            options: { values: [missions, logement, erp, qui-suis-je] }
+      - { name: lien_contact, label: Texte du lien de contact, type: string }
+      - name: domaines
+        label: Cartes sous le haut de page
+        type: object
+        list: true
+        fields:
+          - { name: titre, label: Titre, type: string }
+          - { name: texte, label: Texte, type: text }
+          - name: lien
+            label: Mène à
+            type: select
+            options: { values: [missions, logement, erp, qui-suis-je] }
+      - name: chiffres
+        label: Chiffres clés
+        type: object
+        list: true
+        fields:
+          - { name: nombre, label: Chiffre, type: string }
+          - { name: libelle, label: Libellé, type: string }
+      - { name: citation, label: Citation, type: string }
+      - { name: citation_texte, label: Texte sous la citation, type: text }
+
+  - name: projets
+    label: Projets
+    type: file
+    path: _data/projets.yml
+    fields:
+      - name: projets
+        label: Projets (dans l'ordre d'affichage)
+        type: object
+        list: true
+        fields:
+          - { name: nom, label: Nom du projet, type: string }
+          - { name: lieu, label: Lieu, type: string }
+          - { name: moa, label: "Maître d'ouvrage (MOA)", type: string }
+          - { name: description, label: Description, type: text }
+          - { name: statut, label: "Statut (ex. Livré 2024)", type: string }
+          - name: mission
+            label: Mission
+            type: select
+            options: { values: ["Suivi de chantier", "MOE d'exécution", "Économie de la construction", "AMO"] }
+          - { name: erp, label: "Afficher aussi sur la page ERP", type: boolean }
+          - { name: photo, label: Photo, type: image }
+
+  - name: pages
+    label: Pages Logement, ERP, Missions, Qui suis-je
+    type: file
+    path: _data/pages.yml
+    fields:
+      - name: logement
+        label: Page Logement
+        type: object
+        fields:
+          - { name: sur_titre, label: Sur-titre, type: string }
+          - { name: titre, label: Titre, type: string }
+          - { name: introduction, label: Introduction, type: text }
+      - name: erp
+        label: Page ERP
+        type: object
+        fields:
+          - { name: sur_titre, label: Sur-titre, type: string }
+          - { name: titre, label: Titre, type: string }
+          - { name: introduction, label: "Introduction (ligne vide = nouveau paragraphe)", type: text }
+          - { name: sous_titre, label: Sous-titre au-dessus des projets, type: string }
+      - name: missions
+        label: Page Missions
+        type: object
+        fields:
+          - { name: sur_titre, label: Sur-titre, type: string }
+          - { name: titre, label: Titre, type: string }
+          - name: missions
+            label: Missions
+            type: object
+            list: true
+            fields:
+              - { name: numero, label: Numéro, type: string }
+              - { name: titre, label: Titre, type: string }
+              - { name: texte, label: Texte, type: text }
+              - name: projets_de
+                label: Projets affichés (selon leur mission)
+                type: select
+                options: { multiple: true, values: ["Suivi de chantier", "MOE d'exécution", "Économie de la construction", "AMO"] }
+      - name: qui
+        label: Page Qui suis-je
+        type: object
+        fields:
+          - { name: sur_titre, label: Sur-titre, type: string }
+          - { name: nom, label: Nom, type: string }
+          - { name: portrait, label: Portrait, type: image }
+          - { name: presentation, label: "Présentation (ligne vide = nouveau paragraphe)", type: text }
+          - { name: clients_titre, label: Titre « Clients », type: string }
+          - { name: clients, label: Clients, type: text }
+          - { name: contact_titre, label: Titre du bandeau contact, type: string }
+          - { name: contact_lieu, label: Lieu, type: string }
+          - { name: email, label: Adresse e-mail, type: string }
+
+  - name: reglages
+    label: Réglages du site
+    type: file
+    path: _data/reglages.yml
+    fields:
+      - { name: masquer_de_google, label: "Masquer le site de Google (pendant le développement)", type: boolean }
+      - { name: pied_de_page, label: Texte du pied de page, type: string }
+      - name: menu
+        label: Libellés du menu
+        type: object
+        fields:
+          - { name: projets, label: Projets, type: string }
+          - { name: logement, label: Logement, type: string }
+          - { name: erp, label: ERP, type: string }
+          - { name: missions, label: Missions, type: string }
+          - { name: qui, label: Qui suis-je, type: string }
+      - name: couleurs
+        label: "Couleurs (code #RRGGBB)"
+        type: object
+        fields:
+          - { name: ardoise, label: Couleur principale (ardoise), type: string }
+          - { name: bleu_nuit, label: Bleu nuit, type: string }
+          - { name: laiton, label: Laiton, type: string }
+          - { name: titres, label: Titres, type: string }
+          - { name: texte, label: Texte courant, type: string }
+          - { name: fond, label: Fond de page, type: string }
+          - { name: fond_bleute, label: Fond bleuté, type: string }
+          - { name: fond_sable, label: Fond sable, type: string }

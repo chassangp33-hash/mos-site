@@ -1,0 +1,29 @@
+sur_titre: BORDEAUX & GIRONDE
+titre: |-
+  Une maîtrise d'œuvre engagée,
+  au service de vos opérations.
+accroche: La maîtrise de chaque étape et la rigueur dans l'exécution
+presentation: Maîtrise d'oeuvre d'exécution, économie de la construction et assistance à maîtrise d'ouvrage pour vos opérations de logements et ERP.
+bouton:
+  texte: Découvrir mes missions
+  lien: missions
+lien_contact: Me contacter
+domaines:
+- titre: Missions
+  texte: MOE d'exécution, économie de la construction, assistance à maîtrise d'ouvrage.
+  lien: missions
+- titre: ERP
+  texte: Hôtels, crèches, salles recevant du public.
+  lien: erp
+- titre: Logements
+  texte: Logements collectifs, de la conception à la livraison.
+  lien: logement
+chiffres:
+- nombre: 20+
+  libelle: PROJETS
+- nombre: 300+
+  libelle: Logements
+- nombre: +10 ans
+  libelle: D'expertise
+citation: « Une présence de terrain, l'énergie dans l'action »
+citation_texte: Plus de 10 ans d'expérience en direction de travaux, au service de vos opérations de logements et ERP.

@@ -1,0 +1,17 @@
+---
+layout: default
+rubrique: projets
+slug_mos: erp
+titre_onglet: "ERP · MOS Maîtrise d'œuvre"
+description: "Opérations d'ERP (hôtels, bureaux, commerces, crèches) accompagnées par MOS Maîtrise d'œuvre."
+---
+{%- assign pg = site.data.pages.erp -%}
+<section class="page"><div class="wrap">
+<p class="eyebrow">{{ pg.sur_titre | escape }}</p>
+<h1 class="h2">{{ pg.titre | escape }}</h1>
+<div class="lead-bloc">{{ pg.introduction | markdownify }}</div>
+<p class="sous-titre">{{ pg.sous_titre | escape }}</p>
+<div class="grille">
+{% for p in site.data.projets.projets %}{% if p.erp %}{% include carte.html p=p %}{% endif %}{% endfor %}
+</div>
+</div></section>

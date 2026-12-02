@@ -1,0 +1,27 @@
+---
+layout: default
+intro: true
+titre_onglet: "MOS Maîtrise d'œuvre · Bordeaux & Gironde"
+description: "MOS Maîtrise d'œuvre : maîtrise d'œuvre d'exécution, économie de la construction et assistance à maîtrise d'ouvrage pour vos opérations de logements et d'ERP, à Bordeaux et en Gironde."
+---
+{%- assign a = site.data.accueil -%}
+<section class="hero">
+<p class="eyebrow">{{ a.sur_titre | escape }}</p>
+<h1>{{ a.titre | escape | newline_to_br }}</h1>
+<p class="accent">{{ a.accroche | escape }}</p>
+<p class="lead">{{ a.presentation | escape }}</p>
+<div class="actions">
+<a href="{{ '/' | append: a.bouton.lien | append: '.html' | relative_url }}" class="btn">{{ a.bouton.texte | escape }}</a>
+<a href="{{ '/qui-suis-je.html#contact' | relative_url }}" class="lien-or">{{ a.lien_contact | escape }}</a>
+</div>
+</section>
+<section class="trio" aria-label="Domaines">
+{% for d in a.domaines %}<a href="{{ '/' | append: d.lien | append: '.html' | relative_url }}"><h3>{{ d.titre | escape }}</h3><p>{{ d.texte | escape }}</p></a>
+{% endfor %}</section>
+<section class="wrap" aria-label="Chiffres clés"><div class="chiffres">
+{% for ch in a.chiffres %}<div><p class="nb">{{ ch.nombre | escape }}</p><p class="lib">{{ ch.libelle | escape }}</p></div>
+{% endfor %}</div></section>
+<section class="citation">
+<blockquote>{{ a.citation | escape }}</blockquote>
+<p>{{ a.citation_texte | escape }}</p>
+</section>

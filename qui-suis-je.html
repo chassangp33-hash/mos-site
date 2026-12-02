@@ -1,0 +1,24 @@
+---
+layout: default
+slug_mos: qui
+titre_onglet: "Qui suis-je ? · MOS Maîtrise d'œuvre"
+description: "Méthy Sella, fondatrice de MOS Maîtrise d'œuvre à Bordeaux."
+---
+{%- assign q = site.data.pages.qui -%}
+<section class="page"><div class="wrap qui">
+<div class="portrait">{% if q.portrait and q.portrait != '' %}<img src="{{ q.portrait | relative_url }}" alt="Portrait de {{ q.nom | escape }}">{% else %}<p>[Portrait]</p>{% endif %}</div>
+<div>
+<p class="eyebrow">{{ q.sur_titre | escape }}</p>
+<h1 class="h2" style="margin-bottom:24px">{{ q.nom | escape }}</h1>
+<div class="lead-bloc">{{ q.presentation | markdownify }}</div>
+<p class="sous-titre" style="color:var(--ardoise);margin:12px 0 10px">{{ q.clients_titre | escape }}</p>
+<p class="lead">{{ q.clients | escape }}</p>
+</div>
+</div></section>
+<section class="contact" id="contact"><div class="wrap">
+<div>
+<h2>{{ q.contact_titre | escape }}</h2>
+<p>{{ q.contact_lieu | escape }}</p>
+</div>
+<a href="mailto:{{ q.email | escape }}">{{ q.email | escape }}</a>
+</div></section>

@@ -1,0 +1,9 @@
+<article class="carte">
+{% if include.p.photo and include.p.photo != '' %}<img src="{{ include.p.photo | relative_url }}" alt="{{ include.p.nom | escape }}" loading="lazy">{% else %}<div class="ph"><p>[Photo — {{ include.p.nom | escape }}]</p></div>{% endif %}
+<div class="corps">
+<div class="titre"><h3>{{ include.p.nom | escape }}</h3><p class="statut">{{ include.p.statut | escape }}</p></div>
+<p class="lieu">{{ include.p.lieu | escape }}{% if include.p.moa and include.p.moa != '' %} · MOA {{ include.p.moa | escape }}{% endif %}</p>
+<p class="desc">{{ include.p.description | escape }}</p>
+<p class="tag">{{ include.p.mission | escape }}</p>
+</div>
+</article>

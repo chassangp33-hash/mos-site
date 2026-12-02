@@ -1,0 +1,22 @@
+---
+layout: default
+slug_mos: missions
+titre_onglet: "Missions · MOS Maîtrise d'œuvre"
+description: "Maîtrise d'œuvre d'exécution, économie de la construction et assistance à maîtrise d'ouvrage."
+---
+{%- assign pg = site.data.pages.missions -%}
+<section><div class="wrap" style="padding-top:72px;padding-bottom:56px">
+<p class="eyebrow">{{ pg.sur_titre | escape }}</p>
+<h1 class="h2" style="margin-bottom:0">{{ pg.titre | escape }}</h1>
+</div></section>
+{% for m in pg.missions %}<section class="mission m{{ forloop.index }}"><div class="wrap">
+<div>
+<p class="num">{{ m.numero | escape }}</p>
+<h3>{{ m.titre | escape }}</h3>
+<p class="txt">{{ m.texte | escape }}</p>
+</div>
+<div class="puces">
+{% for p in site.data.projets.projets %}{% if m.projets_de contains p.mission %}<div class="puce"><h4>{{ p.nom | escape }}</h4><p>{{ p.lieu | escape }}</p></div>
+{% endif %}{% endfor %}</div>
+</div></section>
+{% endfor %}
