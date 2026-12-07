@@ -63,42 +63,55 @@ projets:
     lieu: Le Bouscat
     moa: Idéal Groupe
     description: >-
-      74 logements individuels et un immeuble de bureaux, avec commerces.
-      Accompagnement pour la signature des marchés et le démarrage du chantier.
-    statut: Chantier en cours
+      Construction d'un ensemble de 74 logements individuels et un immeuble de
+      bureaux, avec commerces
+
+      Accompagnement pour la sélection des entreprises, la signature des marchés
+      et le démarrage du chantier
+    statut: Livré
     mission: AMO
     erp: true
   - nom: Dock D
     lieu: Bassins à Flot, Bordeaux
     moa: Idéal Groupe
     description: >-
-      48 logements et 10 maisons. Consultation des entreprises, signature des
-      marchés, démarches concessionnaires et démarrage de chantier.
-    statut: Chantier en cours
+      Construction de 48 logements et 10 maisons
+
+      Consultation des entreprises, signature des marchés, démarches
+      concessionnaires et démarrage de chantier
+    statut: Livré
     mission: AMO
     erp: false
   - nom: Tholosa
     lieu: Mérignac
     moa: Domofrance & CTI Promotion
     description: >-
-      48 logements et 2 commerces. Rédaction de CCTP pour l'agence Greenwich
-      0013. Cerqual NF Habitat.
+      Construction de 48 logements et 2 commerces
+
+      Rédaction des CCTP, estimatif et analyse des offres pour l'agence
+      d'architecture Greenwich 0013
+
+      Cerqual NF Habitat.
     statut: En cours
     mission: Économie de la construction
     erp: true
   - nom: Créon
     lieu: Créon
     moa: Gironde Habitat
-    description: 13 logements collectifs. Rédaction de CCTP. Label Prestaterre.
+    description: |-
+      Construction de 13 logements collectifs
+      Rédaction de CCTP
+      Label Prestaterre
     statut: En cours
     mission: Économie de la construction
     erp: false
   - nom: Gironde sur Dropt
     lieu: Gironde-sur-Dropt
     moa: Gironde Habitat
-    description: >-
-      26 logements individuels et collectifs et 5 commerces. Rédaction de CCTP
-      pour l'agence A3 Architectes. Label Prestaterre.
+    description: |-
+      Construction de 26 logements individuels et collectifs et 5 commerces
+      Rédaction de CCTP pour l'agence d'architecture A3 Architectes
+      Label Prestaterre
     statut: DCE en cours
     mission: Économie de la construction
     erp: true
@@ -106,8 +119,12 @@ projets:
     lieu: Salleboeuf
     moa: STOA Promotion
     description: >-
-      26 logements collectifs et 19 maisons. Mission de maîtrise d'œuvre
-      d'exécution.
-    statut: Appel d'offre en cours
+      Construction de 26 logements collectifs et 19 maisons
+
+      Mission de maîtrise d'œuvre d'exécution du PRO à la fin du parfait
+      achèvement
+
+      Label Prestaterre
+    statut: "Chantier en cours "
     mission: MOE d'exécution
     erp: false
