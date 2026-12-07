@@ -1,97 +1,113 @@
 projets:
-- nom: Les Terrasses de Victoria
-  lieu: Quartier Euratlantique, Bordeaux
-  moa: Investia
-  description: 23 logements avec terrasse végétalisée, NF HQE 5 étoiles. Suivi de chantier pour l'agence Greenwich 0013.
-  statut: Livré 2023
-  mission: Suivi de chantier
-  erp: false
-  photo: ''
-- nom: Sud Bassin
-  lieu: La Teste-de-Buch
-  moa: STOA Promotion
-  description: 19 logements et 2 commerces. Suivi de chantier pour l'agence Camus et de Folmont.
-  statut: Livré 2023
-  mission: Suivi de chantier
-  erp: true
-  photo: ''
-- nom: Cardinal
-  lieu: Floirac
-  moa: Axanis
-  description: 18 logements collectifs. Suivi de chantier pour l'agence Greenwich 0013.
-  statut: Livré 2024
-  mission: Suivi de chantier
-  erp: false
-  photo: ''
-- nom: 25 Degrés
-  lieu: Andernos-les-Bains
-  moa: Idéal Groupe
-  description: 15 logements collectifs. Accompagnement pour la signature des marchés.
-  statut: Livré fin 2024
-  mission: AMO
-  erp: false
-  photo: ''
-- nom: Liséa
-  lieu: Le Haillan
-  moa: Edouard Denis
-  description: 31 logements. Suivi de chantier pour Kaliope.Exe, maître d'œuvre.
-  statut: Livré 2025
-  mission: Suivi de chantier
-  erp: false
-  photo: ''
-- nom: Villa Caudéran
-  lieu: Bordeaux
-  moa: Alchimètre & Equity
-  description: 5 maisons de ville. Mission de maîtrise d'œuvre d'exécution.
-  statut: Livraison fin 2025
-  mission: MOE d'exécution
-  erp: false
-  photo: ''
-- nom: Ceïba
-  lieu: Le Bouscat
-  moa: Idéal Groupe
-  description: 74 logements individuels et un immeuble de bureaux, avec commerces. Accompagnement pour la signature des marchés et le démarrage du chantier.
-  statut: Chantier en cours
-  mission: AMO
-  erp: true
-  photo: ''
-- nom: Dock D
-  lieu: Bassins à Flot, Bordeaux
-  moa: Idéal Groupe
-  description: 48 logements et 10 maisons. Consultation des entreprises, signature des marchés, démarches concessionnaires et démarrage de chantier.
-  statut: Chantier en cours
-  mission: AMO
-  erp: false
-  photo: ''
-- nom: Tholosa
-  lieu: Mérignac
-  moa: Domofrance & CTI Promotion
-  description: 48 logements et 2 commerces. Rédaction de CCTP pour l'agence Greenwich 0013. Cerqual NF Habitat.
-  statut: En cours
-  mission: Économie de la construction
-  erp: true
-  photo: ''
-- nom: Créon
-  lieu: Créon
-  moa: Gironde Habitat
-  description: 13 logements collectifs. Rédaction de CCTP. Label Prestaterre.
-  statut: En cours
-  mission: Économie de la construction
-  erp: false
-  photo: ''
-- nom: Gironde sur Dropt
-  lieu: Gironde-sur-Dropt
-  moa: Gironde Habitat
-  description: 26 logements individuels et collectifs et 5 commerces. Rédaction de CCTP pour l'agence A3 Architectes. Label Prestaterre.
-  statut: DCE en cours
-  mission: Économie de la construction
-  erp: true
-  photo: ''
-- nom: Villa des Coteaux
-  lieu: Salleboeuf
-  moa: STOA Promotion
-  description: 26 logements collectifs et 19 maisons. Mission de maîtrise d'œuvre d'exécution.
-  statut: Appel d'offre en cours
-  mission: MOE d'exécution
-  erp: false
-  photo: ''
+  - nom: Les Terrasses de Victoria
+    lieu: Quartier Euratlantique, Bordeaux
+    moa: Investia
+    description: >-
+      Construction d'un bâtiment de 23 logements avec terrasse végétalisée, NF
+      HQE 5 étoiles
+
+      Suivi de chantier pour l'agence d'architecture Greenwich 0013
+    statut: Livré en 2023
+    mission: Suivi de chantier
+    erp: false
+  - nom: Sud Bassin
+    lieu: La Teste-de-Buch
+    moa: STOA Promotion
+    description: |-
+      Construction d'un bâtiment de 19 logements et 2 commerces
+      Suivi de chantier pour l'agence d'architecture Camus et de Folmont
+    statut: Livré en 2023
+    mission: Suivi de chantier
+    erp: true
+  - nom: Cardinal
+    lieu: Floirac
+    moa: Axanis
+    description: |-
+      Construction de deux bâtiments de 18 logements collectifs
+      Suivi de chantier pour l'agence d'architecture Greenwich 0013
+    statut: Livré en 2024
+    mission: Suivi de chantier
+    erp: false
+  - nom: 25 Degrés
+    lieu: Andernos-les-Bains
+    moa: Idéal Groupe
+    description: |-
+      15 logements collectifs
+      Accompagnement pour la signature des marchés
+    statut: Livré fin 2024
+    mission: AMO
+    erp: false
+  - nom: Liséa
+    lieu: Le Haillan
+    moa: Edouard Denis
+    description: |-
+      Construction d'un bâtiment de 31 logements
+      Suivi de chantier pour Kaliope.Exe, maître d'œuvre
+    statut: Livré en 2025
+    mission: Suivi de chantier
+    erp: false
+  - nom: Villa Caudéran
+    lieu: Bordeaux
+    moa: Alchimètre & Equity
+    description: >-
+      Construction de 5 maisons de ville
+
+      Coliving sénior 
+
+      Mission de maîtrise d'œuvre d'exécution du PRO à la fin de la garantie de
+      parfait achèvement. 
+    statut: Livré fin 2025
+    mission: MOE d'exécution
+    erp: false
+  - nom: Ceïba
+    lieu: Le Bouscat
+    moa: Idéal Groupe
+    description: >-
+      74 logements individuels et un immeuble de bureaux, avec commerces.
+      Accompagnement pour la signature des marchés et le démarrage du chantier.
+    statut: Chantier en cours
+    mission: AMO
+    erp: true
+  - nom: Dock D
+    lieu: Bassins à Flot, Bordeaux
+    moa: Idéal Groupe
+    description: >-
+      48 logements et 10 maisons. Consultation des entreprises, signature des
+      marchés, démarches concessionnaires et démarrage de chantier.
+    statut: Chantier en cours
+    mission: AMO
+    erp: false
+  - nom: Tholosa
+    lieu: Mérignac
+    moa: Domofrance & CTI Promotion
+    description: >-
+      48 logements et 2 commerces. Rédaction de CCTP pour l'agence Greenwich
+      0013. Cerqual NF Habitat.
+    statut: En cours
+    mission: Économie de la construction
+    erp: true
+  - nom: Créon
+    lieu: Créon
+    moa: Gironde Habitat
+    description: 13 logements collectifs. Rédaction de CCTP. Label Prestaterre.
+    statut: En cours
+    mission: Économie de la construction
+    erp: false
+  - nom: Gironde sur Dropt
+    lieu: Gironde-sur-Dropt
+    moa: Gironde Habitat
+    description: >-
+      26 logements individuels et collectifs et 5 commerces. Rédaction de CCTP
+      pour l'agence A3 Architectes. Label Prestaterre.
+    statut: DCE en cours
+    mission: Économie de la construction
+    erp: true
+  - nom: Villa des Coteaux
+    lieu: Salleboeuf
+    moa: STOA Promotion
+    description: >-
+      26 logements collectifs et 19 maisons. Mission de maîtrise d'œuvre
+      d'exécution.
+    statut: Appel d'offre en cours
+    mission: MOE d'exécution
+    erp: false
